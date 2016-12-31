@@ -3,6 +3,7 @@ These are side-quests and expeditions provided by the Clerk NPC. These should gi
 ## Beacon of Purity
 Player found a living tree.
 * Discover a Living Tree
+
 Rewards: Wand of Sparking, Living Wood Chest
 
 # Daily Posts
