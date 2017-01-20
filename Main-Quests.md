@@ -11,12 +11,14 @@ These are quests provided by the Guide to help point the player in the right dir
 * The Strongest Muscle
 * Mushroom Trip
 * Slimy Monarch
+
 ## Evil Biome Quests
 * An Evil Presence
 * Harbinger of Decay/Blood
 * The Worm that Turned / Crimson Heart and Mind
 * The Goblin Hoard
 * Magic Space Metal
+
 ## WoF Preparation
 * Jungle Mystics
 * Desert Palaeontology
@@ -24,6 +26,7 @@ These are quests provided by the Guide to help point the player in the right dir
 * A Bone to Pick
 * Bat out of the Underworld
 * The Final Test
+
 ## Hardmode
 * Welcome to Hardmode
 * Winter Hostilities (Christmas)
@@ -37,6 +40,7 @@ These are quests provided by the Guide to help point the player in the right dir
 * Amazing Chest Ahead
 * Avatar of Frost
 * Forbidden Sands
+
 ## Mechbosses
 * Mechanical Mayhem
 * Hard Stare
@@ -45,6 +49,7 @@ These are quests provided by the Guide to help point the player in the right dir
 * Crowning Glory
 * Fun Guy
 * Jungle Unchained
+
 ## Post-Plantera
 * Restless Warriors
 * 
